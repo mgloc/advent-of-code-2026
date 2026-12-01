@@ -1,0 +1,8 @@
+{
+  "name": "advent-of-code-2026",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  }
+}
