@@ -9,6 +9,10 @@ function readFile(filename: string): number[] {
 const ids = readFile(import.meta.dirname + '/example.txt');
 let threes: number[];
 
+function arrayProduct(array: number[]): number {
+    return array.reduce((acc, x) => { return acc * x }, 1)
+}
+
 function countOccurence(ids: number[]): Map<number, number> {
     const hash: Map<number, number> = new Map();
     ids.forEach((id) => {
@@ -24,8 +28,7 @@ function threeMostCommon(ids: number[]) {
 }
 
 threes = threeMostCommon(ids);
-console.log(threes);
-console.log(threes.reduce((acc, x) => { return acc * x }, 1))
+console.log(`PART 1: ${threes}; ${arrayProduct(threes)}`);
 
 // PART 2
 
@@ -36,5 +39,4 @@ function threeLeastCommon(ids: number[]) {
 }
 
 threes = threeLeastCommon(ids);
-console.log(threes);
-console.log(threes.reduce((acc, x) => { return acc * x }, 1))
+console.log(`PART 2: ${threes}; ${arrayProduct(threes)}`);
